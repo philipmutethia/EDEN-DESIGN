@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eden Designs | Creative Design Studio &amp; Brand Platform</title>
+  <meta
+    name="description"
+    content="Eden Designs is a creative platform focused on transforming ideas into impactful visual and digital experiences — Brand Identity, Graphic Design, Posters, UI/UX, and Web Design."
+  />
+  <meta property="og:title" content="Eden Designs | Creative Design Studio" />
+  <meta
+    property="og:description"
+    content="Transforming ideas into impactful visual and digital experiences with precision and accuracy."
+  />
+  <meta property="og:image" content="assets/eden-designs-logo.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/eden-designs-logo.jpg" type="image/jpeg" />
+  <link rel="stylesheet" href="css/styles.css?v=2" />
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Eden Designs Home">
+        <img
+          src="assets/eden-designs-mark.png"
+          alt="Eden Designs Logo"
+          class="brand-logo"
+        />
+        <span class="brand-text">
+          EDEN<span class="accent">.</span>DESIGNS
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#services" class="nav-link" data-section="services">Services</a>
+        <a href="#work" class="nav-link" data-section="work">Work</a>
+        <a href="#process" class="nav-link" data-section="process">Process</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        <a href="https://v0-mutethia-philip-portfol-philipmutethia004-gmailcoms-projects.vercel.app/" class="nav-link" target="_blank" rel="noopener noreferrer" style="color:var(--accent);font-weight:600;">My Portfolio ↗</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm desktop-only">
+          Start a Project
+          <span aria-hidden="true">↗</span>
+        </a>
+        <button
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#services" class="mobile-link">Services</a>
+      <a href="#work" class="mobile-link">Work</a>
+      <a href="#process" class="mobile-link">Process</a>
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <a href="https://v0-mutethia-philip-portfol-philipmutethia004-gmailcoms-projects.vercel.app/" class="mobile-link" target="_blank" rel="noopener noreferrer" style="color:var(--accent);font-weight:600;">My Portfolio ↗</a>
+      <a href="#contact" class="btn btn-primary mobile-cta">Start a Project ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-layout">
+        <div class="hero-copy reveal">
+          <div class="pill-badge">
+            <span class="status-dot"></span>
+            <span>CREATIVE DESIGN STUDIO • WORLDWIDE</span>
+          </div>
+
+          <h1 class="hero-title">
+            Transforming Ideas Into
+            <span class="gradient-text">Impactful Visual</span>
+            Experiences<span class="accent">.</span>
+          </h1>
+
+          <p class="hero-tagline">
+            “Crafting Timeless Designs With Precision and Accuracy.”
+          </p>
+
+          <p class="hero-desc">
+            Eden Designs is a creative platform focused on building memorable brand
+            identities, high-impact promotional visuals, and modern digital experiences
+            for ambitious brands and creators.
+          </p>
+        </div>
+
+        <div class="hero-visual reveal">
+          <img
+            src="assets/eden-designs-mark.png"
+            alt="Eden Designs Logo"
+            class="emblem-img"
+          />
+        </div>
+      </div>
+
+      <!-- Simple Automatic Left-to-Right Showcase of Top 3 Designs -->
+      <div class="hero-marquee-wrap" aria-label="Featured Designs Showcase">
+        <div class="marquee-viewport">
+          <div class="marquee-track" id="hero-marquee-track">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section border-top">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">Studio Capabilities</p>
+            <h2 class="section-title">
+              What We Create<span class="accent">.</span>
+            </h2>
+          </div>
+          <p class="section-subtitle">
+            Structured creative solutions engineered for clarity, distinction, and
+            real-world commercial impact.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="card service-card reveal">
+            <div class="service-top">
+              <span class="service-num">01</span>
+              <span class="service-tag">Identity</span>
+            </div>
+            <h3>Logo &amp; Brand Identity</h3>
+            <p>
+              Distinctive geometric logomarks, typography systems, and cohesive brand
+              guidelines built to scale across print and digital touchpoints.
+            </p>
+            <button class="text-link inquire-btn" data-service="Logo and Brand Identity">
+              Request Service →
+            </button>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="service-top">
+              <span class="service-num">02</span>
+              <span class="service-tag">Print &amp; Visual</span>
+            </div>
+            <h3>Graphic &amp; Label Design</h3>
+            <p>
+              High-precision visual communications, product labels, brochures, and
+              brand collateral crafted with balanced layout and color harmony.
+            </p>
+            <button class="text-link inquire-btn" data-service="Graphic and Label Design">
+              Request Service →
+            </button>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="service-top">
+              <span class="service-num">03</span>
+              <span class="service-tag">Campaigns</span>
+            </div>
+            <h3>Posters &amp; Advertising</h3>
+            <p>
+              Atmospheric event posters, product advertisements, and promotional key
+              visuals designed to command immediate attention.
+            </p>
+            <button class="text-link inquire-btn" data-service="Posters and Advertising">
+              Request Service →
+            </button>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="service-top">
+              <span class="service-num">04</span>
+              <span class="service-tag">Social</span>
+            </div>
+            <h3>Social Media Design</h3>
+            <p>
+              Scroll-stopping campaign graphics, feed templates, and digital flyers
+              tailored for consistent, high-engagement brand storytelling.
+            </p>
+            <button class="text-link inquire-btn" data-service="Social Media Design">
+              Request Service →
+            </button>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="service-top">
+              <span class="service-num">05</span>
+              <span class="service-tag">Product</span>
+            </div>
+            <h3>UI/UX Design</h3>
+            <p>
+              Human-centered mobile and web interfaces with intuitive user flows,
+              clean component hierarchy, and modern dark/light themes.
+            </p>
+            <button class="text-link inquire-btn" data-service="UI/UX Design">
+              Request Service →
+            </button>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="service-top">
+              <span class="service-num">06</span>
+              <span class="service-tag">Web</span>
+            </div>
+            <h3>Website Design</h3>
+            <p>
+              Responsive, modern websites built for speed, visual authority, and
+              seamless conversion across desktop and mobile devices.
+            </p>
+            <button class="text-link inquire-btn" data-service="Website Design">
+              Request Service →
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work Section -->
+    <section id="work" class="section section-alt border-top">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2 class="section-title">
+              Studio Showcase<span class="accent">.</span>
+            </h2>
+          </div>
+          <p class="section-subtitle">
+            Explore brand identities, commercial posters, social campaigns, and digital
+            products crafted through Eden Designs.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="branding">Brand Identity</button>
+          <button class="filter-btn" data-filter="posters">Posters &amp; Campaigns</button>
+          <button class="filter-btn" data-filter="digital">Digital &amp; UI/UX</button>
+        </div>
+
+        <div id="work-grid" class="work-grid">
+          <!-- Populated cleanly from JS data -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Studio Process -->
+    <section id="process" class="section border-top">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">Studio Workflow</p>
+            <h2 class="section-title">
+              How We Work<span class="accent">.</span>
+            </h2>
+          </div>
+          <p class="section-subtitle">
+            Select a stage to inspect how Eden Designs moves from initial vision to
+            final delivery.
+          </p>
+        </div>
+
+        <div class="process-layout reveal">
+          <div class="process-tabs" id="process-tabs"></div>
+          <div class="process-panel" id="process-panel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Eden Designs -->
+    <section id="about" class="section section-alt border-top">
+      <div class="container">
+        <div class="about-card reveal">
+          <div class="about-media">
+            <img
+              src="assets/poster-eden-services.jpg"
+              alt="Eden Graphic Designs Services Showcase"
+              class="about-img"
+            />
+          </div>
+          <div class="about-content">
+            <p class="eyebrow">About The Studio</p>
+            <h2 class="section-title">
+              Built Around Precision &amp; Creative Clarity<span class="accent">.</span>
+            </h2>
+            <p class="about-lead">
+              Eden Designs is a creative platform founded by Mutethia Philip, dedicated to
+              transforming ideas into impactful visual and digital experiences.
+            </p>
+            <p class="about-body">
+              From geometric brand marks and commercial posters to modern web and mobile
+              interfaces, every project is approached with analytical structure,
+              typographic discipline, and visual storytelling.
+            </p>
+            <div class="about-actions">
+              <a href="#contact" class="btn btn-primary">Work With Us →</a>
+              <a
+                href="https://v0-mutethia-philip-portfol-philipmutethia004-gmailcoms-projects.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                Founder&apos;s Portfolio ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section border-top">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">Initiate Collaboration</p>
+            <h2 class="section-title">
+              Let&apos;s Create Something Extraordinary<span class="accent">.</span>
+            </h2>
+          </div>
+          <p class="section-subtitle">
+            Tell us about your brand, campaign, or digital product. Reach out directly
+            or compose a brief below.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-info card reveal">
+            <h3>Direct Channels</h3>
+            <div class="contact-items">
+              <div class="contact-item">
+                <div>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:edendesigns88@gmail.com" class="contact-value">
+                    edendesigns88@gmail.com
+                  </a>
+                </div>
+                <button type="button" class="copy-btn" data-copy="edendesigns88@gmail.com">
+                  Copy
+                </button>
+              </div>
+
+              <div class="contact-item">
+                <div>
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+254745050048" class="contact-value">
+                    0745050048 (+254 745 050 048)
+                  </a>
+                </div>
+                <button type="button" class="copy-btn" data-copy="0745050048">
+                  Copy
+                </button>
+              </div>
+
+              <a
+                href="https://wa.me/254745050048?text=Hi%20Eden%20Designs%2C%20I%20would%20like%20to%20discuss%20a%20creative%20project."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="whatsapp-box"
+              >
+                <div>
+                  <span class="contact-label emerald">WhatsApp Instant Chat</span>
+                  <p class="contact-value">Chat directly with Eden Designs</p>
+                </div>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <form id="contact-form" class="contact-form card reveal" novalidate>
+            <h3>Project Brief</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="c-name">Name <span class="accent">*</span></label>
+                <input id="c-name" name="name" type="text" required placeholder="Your full name" />
+              </div>
+              <div class="form-group">
+                <label for="c-email">Email <span class="accent">*</span></label>
+                <input id="c-email" name="email" type="email" required placeholder="you@example.com" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="c-service">Project Type</label>
+                <select id="c-service" name="service">
+                  <option value="Logo and Brand Identity">Logo and Brand Identity</option>
+                  <option value="Graphic and Label Design">Graphic and Label Design</option>
+                  <option value="Posters and Advertising">Posters and Advertising</option>
+                  <option value="Social Media Design">Social Media Design</option>
+                  <option value="UI/UX Design">UI/UX Design</option>
+                  <option value="Website Design">Website Design</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="c-budget">Budget (Optional)</label>
+                <select id="c-budget" name="budget">
+                  <option value="Optional — Let's discuss">Optional — Let&apos;s discuss</option>
+                  <option value="Under $250">Under $250</option>
+                  <option value="$250 – $500">$250 – $500</option>
+                  <option value="$500 – $1,000">$500 – $1,000</option>
+                  <option value="$1,000+">$1,000+</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="c-message">Message <span class="accent">*</span></label>
+              <textarea
+                id="c-message"
+                name="message"
+                rows="4"
+                required
+                placeholder="Tell us about your project, goals, and timeline..."
+              ></textarea>
+            </div>
+
+            <div id="form-feedback" class="form-feedback" hidden></div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Prepare &amp; Send Brief →
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">EDEN<span class="accent">.</span>DESIGNS</p>
+        <p class="footer-copy">
+          “Crafting Timeless Designs With Precision and Accuracy.” • Worldwide
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+        <a href="https://v0-mutethia-philip-portfol-philipmutethia004-gmailcoms-projects.vercel.app/" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">My Portfolio ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div id="project-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span id="modal-category" class="eyebrow"></span>
+          <h2 id="modal-title" class="modal-title"></h2>
+        </div>
+        <button id="modal-close" class="modal-close" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-img-wrap">
+          <img id="modal-img" alt="" />
+        </div>
+        <div class="modal-details">
+          <div class="detail-box">
+            <h4>Creative Concept</h4>
+            <p id="modal-concept"></p>
+          </div>
+          <div class="detail-box">
+            <h4>Design Process</h4>
+            <p id="modal-process"></p>
+          </div>
+          <div class="detail-box">
+            <h4>Final Outcome</h4>
+            <p id="modal-outcome"></p>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button id="modal-request" class="btn btn-primary">
+          Request Similar Project →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
